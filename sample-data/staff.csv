@@ -1,0 +1,16 @@
+staff_id,name,role,home_site
+T01,Tech A,Pharmacy technician,North Clinic
+T02,Tech B,Pharmacy technician,South Clinic
+T03,Tech C,Pharmacy technician,Downtown Infusion
+T04,Tech D,Pharmacy technician,Eastside Clinic
+T05,Tech E,Pharmacy technician,Westside Infusion
+T06,Tech F,Pharmacy technician,North Clinic
+T07,Tech G,Pharmacy technician,South Clinic
+T08,Tech H,Pharmacy technician,Downtown Infusion
+T09,Tech I,Pharmacy technician,Eastside Clinic
+T10,Tech J,Pharmacy technician,Westside Infusion
+P01,Pharmacist A,Pharmacist,North Clinic
+P02,Pharmacist B,Pharmacist,South Clinic
+P03,Pharmacist C,Pharmacist,Downtown Infusion
+P04,Pharmacist D,Pharmacist,Eastside Clinic
+P05,Pharmacist E,Pharmacist,Westside Infusion
