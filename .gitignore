@@ -1,0 +1,77 @@
+# Data files (never commit real data)
+data/
+exports/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.json
+*.jsonl
+*.ndjson
+*.parquet
+*.db
+*.sqlite
+*.pdf
+*.msg
+*.eml
+*.docx
+*.doc
+
+# ...except the fictional sample data
+!sample-data/
+!sample-data/*.csv
+!sample-data/*.json
+
+# Local config and secrets
+config.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credential*
+private/
+
+# Output, logs, backups
+output/
+out/
+logs/
+*.log
+*.bak
+*.bak*
+backup*/
+screenshots/
+shots/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Images, media, fonts (licensed fonts stay out)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.otf
+*.ttf
+*.woff
+*.woff2
+*.zip
+
+# ...except the README screenshots
+!docs/*.png
+
+# Browser profiles and OS clutter
+profiles/
+chrome-profile/
+.DS_Store
+Thumbs.db
